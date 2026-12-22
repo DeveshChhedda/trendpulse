@@ -1,0 +1,77 @@
+# Fetches Google Trends + Google News, writes explainers, and publishes the site to GitHub Pages.
+# Runs every 30 minutes, whenever you push a change, and on demand (Actions tab > Update TrendPulse > Run workflow).
+name: Update TrendPulse
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'   # every 30 minutes (GitHub may delay scheduled runs a little at busy times)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['data/db.json']
+
+permissions:
+  contents: write    # save data/db.json back to the repo
+  pages: write
+  id-token: write
+
+concurrency:
+  group: trendpulse
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Fetch trends and build the site
+        run: node scripts/build-static.js
+        env:
+          SITE_NAME: ${{ vars.SITE_NAME }}
+          SITE_TAGLINE: ${{ vars.SITE_TAGLINE }}
+          SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          CUSTOM_DOMAIN: ${{ vars.CUSTOM_DOMAIN }}
+          GEO: ${{ vars.GEO }}
+          MAX_ARTICLES_PER_RUN: ${{ vars.MAX_ARTICLES_PER_RUN }}
+          AUTO_PUBLISH: 'true'
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
+          ADSENSE_SLOT_HEADER: ${{ vars.ADSENSE_SLOT_HEADER }}
+          ADSENSE_SLOT_SIDEBAR: ${{ vars.ADSENSE_SLOT_SIDEBAR }}
+          ADSENSE_SLOT_INFEED: ${{ vars.ADSENSE_SLOT_INFEED }}
+          ADSENSE_SLOT_ARTICLE: ${{ vars.ADSENSE_SLOT_ARTICLE }}
+          ADSENSE_SLOT_GAMES: ${{ vars.ADSENSE_SLOT_GAMES }}
+          GA_ID: ${{ vars.GA_ID }}
+          NEWSLETTER_URL: ${{ vars.NEWSLETTER_URL }}
+
+      - name: Save the story database
+        run: |
+          git config user.name "trendpulse-bot"
+          git config user.email "trendpulse-bot@users.noreply.github.com"
+          git add data/db.json
+          git commit -m "Update stories [skip ci]" || echo "No changes"
+          git pull --rebase --autostash || true
+          git push || echo "Push skipped"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
