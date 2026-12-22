@@ -1,0 +1,2331 @@
+{
+ "articles": [
+  {
+   "id": "demo0",
+   "slug": "india-vs-australia-trending-today-match-day-guide",
+   "key": "australia-india",
+   "keyword": "india vs australia",
+   "title": "Why is India vs Australia trending today? Match-day guide",
+   "dek": "A big-ticket India–Australia fixture has sent searches for squads, pitch and live scores soaring.",
+   "category": "sports",
+   "whyTrending": "Match days between India and Australia reliably top Google Trends in India. Fans search for the toss, playing XI, pitch report and live score in the hours before the first ball.",
+   "whatHappened": "Searches typically spike in three waves: the night before (squad and weather), an hour before the toss (playing XI and pitch), and during the innings (live score, highlights). In this demo story, the fixture is a knockout game, so interest is national rather than regional. Coverage across sports outlets focuses on team combinations, the condition of the surface and how dew could affect a chase under lights. Broadcast and streaming platforms also see a surge in interest as viewers look for where to watch.",
+   "keyFacts": [
+    "Interest builds across the day and peaks around the toss",
+    "Playing XI and pitch report are the most-searched follow-ups",
+    "Dew and weather are frequent talking points for evening games",
+    "Streaming and TV listings get a parallel spike"
+   ],
+   "whatItMeans": "For readers, the practical questions are when the match starts, where to watch and who is playing. Watch for the toss decision and any late team changes, which usually trigger a second wave of searches.",
+   "faqs": [
+    {
+     "q": "What time does the match start?",
+     "a": "Check the official tournament schedule; day-night games in India usually start in the afternoon IST."
+    },
+    {
+     "q": "Where can I watch it live?",
+     "a": "Live rights holders publish streaming and TV details before every match."
+    }
+   ],
+   "tags": [
+    "india",
+    "vs",
+    "australia"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "india vs australia — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "india vs australia: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "india vs australia explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 1000000,
+   "trafficLabel": "1M+",
+   "rank": 1,
+   "score": 120,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-19T04:54:03.494Z",
+   "updatedAt": "2026-12-19T04:54:03.494Z",
+   "lastSeenAt": "2026-12-19T05:39:03.494Z",
+   "publishedAt": "2026-12-19T04:54:03.494Z"
+  },
+  {
+   "id": "demo1",
+   "slug": "gold-rate-today",
+   "key": "gold-rate",
+   "keyword": "gold rate today",
+   "title": "Gold rate today: what is moving prices this week",
+   "dek": "Gold searches are up as buyers track daily rates ahead of the wedding season.",
+   "category": "markets",
+   "whyTrending": "Gold is one of India's most consistently searched money topics. Daily rate checks spike when prices move sharply or when festivals and weddings approach.",
+   "whatHappened": "Domestic gold prices follow international prices, converted at the rupee–dollar rate, plus import duty and local taxes. That means a weaker rupee can push Indian prices up even when global gold is flat. Jewellers in different cities quote slightly different rates because of local levies and making charges. In this demo story, interest is being driven by the start of the wedding season, when households compare 22-carat and 24-carat prices across cities before buying.",
+   "keyFacts": [
+    "Indian gold prices = global price × USD/INR + duties and taxes",
+    "22K is used for jewellery, 24K for coins and bars",
+    "City-wise rates differ slightly because of local charges",
+    "Wedding and festival seasons drive search spikes"
+   ],
+   "whatItMeans": "If you are buying, compare the per-gram rate and the making charge separately, and ask for a hallmark. Watch the rupee and global cues for the direction of prices over the next few days.",
+   "faqs": [
+    {
+     "q": "Why is gold cheaper in some cities?",
+     "a": "Local taxes, transport and jeweller margins vary, so quoted rates differ slightly."
+    },
+    {
+     "q": "What is the difference between 22K and 24K?",
+     "a": "24K is about 99.9% pure; 22K is about 91.6% pure and is harder, so it is used for jewellery."
+    }
+   ],
+   "tags": [
+    "gold",
+    "rate",
+    "today"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "gold rate today — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "gold rate today: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "gold rate today explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 500000,
+   "trafficLabel": "500K+",
+   "rank": 2,
+   "score": 115,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-19T03:24:03.494Z",
+   "updatedAt": "2026-12-19T03:24:03.494Z",
+   "lastSeenAt": "2026-12-19T04:54:03.494Z",
+   "publishedAt": "2026-12-19T03:24:03.494Z"
+  },
+  {
+   "id": "demo2",
+   "slug": "why-ai-smartphones-are-trending",
+   "key": "launch-smartphone",
+   "keyword": "ai smartphone launch",
+   "title": "Why AI smartphones are trending: what the new features actually do",
+   "dek": "A wave of phone launches is pushing \"AI phone\" into India's top searches. Here is what that means.",
+   "category": "tech",
+   "whyTrending": "New flagship phones are being marketed around on-device AI, and Indian buyers are searching to understand what is genuinely new.",
+   "whatHappened": "Most \"AI phone\" features fall into a few groups: photo editing (removing objects, improving low-light shots), text tools (summaries, translation, writing help) and assistants that can act across apps. Some features run on the phone's own chip, which is faster and more private; others call the cloud. In this demo story, a launch event has prompted searches for price, availability and whether the AI tools work in Indian languages, which is a deciding factor for many buyers.",
+   "keyFacts": [
+    "AI features cluster into camera, text and assistant tools",
+    "On-device processing is faster and keeps data local",
+    "Indian-language support is a key buyer question",
+    "Price and sale date are the top follow-up searches"
+   ],
+   "whatItMeans": "Before upgrading, check which AI features are available in India and in your language, and whether any require a subscription after a trial period.",
+   "faqs": [
+    {
+     "q": "Do AI features need internet?",
+     "a": "Some run on the phone itself; others need a connection to cloud servers."
+    },
+    {
+     "q": "Are AI features free?",
+     "a": "Many are bundled; some brands may move advanced features to paid plans later."
+    }
+   ],
+   "tags": [
+    "ai",
+    "smartphone",
+    "launch"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "ai smartphone launch — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "ai smartphone launch: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "ai smartphone launch explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 200000,
+   "trafficLabel": "200K+",
+   "rank": 3,
+   "score": 110,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-19T02:24:03.494Z",
+   "updatedAt": "2026-12-19T02:24:03.494Z",
+   "lastSeenAt": "2026-12-19T04:24:03.494Z",
+   "publishedAt": "2026-12-19T02:24:03.494Z"
+  },
+  {
+   "id": "demo3",
+   "slug": "board-exam-date-sheet",
+   "key": "board-date-exam-sheet",
+   "keyword": "board exam date sheet",
+   "title": "Board exam date sheet: how to download it and plan revision",
+   "dek": "Students and parents are searching for the board exam timetable. Here is how to find the official version.",
+   "category": "education",
+   "whyTrending": "Every winter, board exam timetables become one of the most-searched education topics as students plan their revision.",
+   "whatHappened": "Boards publish date sheets as PDFs on their official websites, usually class-wise and stream-wise. Unofficial copies circulate on social media and are sometimes outdated or fake, so students are advised to rely only on the board's site. The date sheet lists the subject, date and time of each exam, along with instructions such as reporting time. In this demo story, the release has triggered searches for subject gaps, practical exam dates and admit card timelines.",
+   "keyFacts": [
+    "Download the date sheet only from the official board website",
+    "Check reporting time, not just exam start time",
+    "Note gaps between subjects to plan revision",
+    "Admit cards are typically issued through schools"
+   ],
+   "whatItMeans": "Pin the official PDF, build a revision plan around the gaps, and watch for admit card and practical exam notices, which usually follow.",
+   "faqs": [
+    {
+     "q": "Where do I download the date sheet?",
+     "a": "From the board's official website, under the latest announcements section."
+    },
+    {
+     "q": "Is the timetable final?",
+     "a": "Boards may revise dates; check the website for any updated notice."
+    }
+   ],
+   "tags": [
+    "board",
+    "exam",
+    "date",
+    "sheet"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "board exam date sheet — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "board exam date sheet: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "board exam date sheet explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 200000,
+   "trafficLabel": "200K+",
+   "rank": 4,
+   "score": 105,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-19T00:24:03.494Z",
+   "updatedAt": "2026-12-19T00:24:03.494Z",
+   "lastSeenAt": "2026-12-19T03:24:03.494Z",
+   "publishedAt": "2026-12-19T00:24:03.494Z"
+  },
+  {
+   "id": "demo4",
+   "slug": "ott-releases-this-week",
+   "key": "ott-releases-week",
+   "keyword": "ott releases this week",
+   "title": "OTT releases this week: why the weekend watchlist is trending",
+   "dek": "Viewers are searching for what is new on streaming platforms this Friday.",
+   "category": "entertainment",
+   "whyTrending": "Friday drops on Netflix, Prime Video, JioHotstar and others drive a weekly spike in \"OTT releases this week\" searches.",
+   "whatHappened": "Streaming platforms cluster new films and series on Thursday nights and Fridays, and viewers search for a single list across services. Theatrical films that arrive on OTT a few weeks after release usually draw the biggest interest. In this demo story, a mix of a thriller series, a family drama and a regional-language hit has pushed the query up, with follow-up searches for cast, runtime and language options.",
+   "keyFacts": [
+    "New titles cluster on Thursday nights and Fridays",
+    "Films arriving after a theatrical run draw the most interest",
+    "Regional-language releases increasingly lead searches",
+    "Viewers search for cast, runtime and dubbing options"
+   ],
+   "whatItMeans": "A single weekly watchlist saves time across platforms. Look out for mid-week surprise drops, which can trend just as strongly.",
+   "faqs": [
+    {
+     "q": "When do new OTT shows release?",
+     "a": "Most land on Thursday night or Friday, though platforms sometimes drop titles mid-week."
+    }
+   ],
+   "tags": [
+    "ott",
+    "releases",
+    "this",
+    "week"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "ott releases this week — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "ott releases this week: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "ott releases this week explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 100000,
+   "trafficLabel": "100K+",
+   "rank": 5,
+   "score": 100,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T22:24:03.494Z",
+   "updatedAt": "2026-12-18T22:24:03.494Z",
+   "lastSeenAt": "2026-12-19T02:24:03.494Z",
+   "publishedAt": "2026-12-18T22:24:03.494Z"
+  },
+  {
+   "id": "demo5",
+   "slug": "delhi-aqi-today",
+   "key": "aqi-delhi",
+   "keyword": "delhi aqi",
+   "title": "Delhi AQI today: what the numbers mean and what changes",
+   "dek": "Air quality searches climb as winter smog returns to Delhi-NCR.",
+   "category": "india",
+   "whyTrending": "When Delhi's Air Quality Index crosses into \"very poor\" or \"severe\", searches for AQI, school closures and GRAP restrictions spike sharply.",
+   "whatHappened": "The AQI is a 0–500 scale built from pollutants such as PM2.5, PM10 and nitrogen dioxide. Readings above 300 are \"very poor\" and above 400 \"severe\". The Graded Response Action Plan (GRAP) sets out steps for each level, from dust controls to curbs on construction and certain vehicles. In this demo story, stagnant winter winds and low temperatures are trapping pollutants, and residents are searching for health advice and which restrictions apply.",
+   "keyFacts": [
+    "AQI above 300 is very poor; above 400 is severe",
+    "GRAP restrictions escalate in stages with the AQI",
+    "Winter inversion traps pollutants near the ground",
+    "Schools may shift to hybrid classes at high levels"
+   ],
+   "whatItMeans": "Check live AQI from official monitoring stations, limit outdoor activity on bad days, and follow official notices for any change in school or traffic rules.",
+   "faqs": [
+    {
+     "q": "What is a safe AQI level?",
+     "a": "Readings of 0–50 are \"good\" and 51–100 \"satisfactory\" on India's national scale."
+    },
+    {
+     "q": "What is GRAP?",
+     "a": "A staged plan of anti-pollution measures that kicks in as AQI worsens."
+    }
+   ],
+   "tags": [
+    "delhi",
+    "aqi"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "delhi aqi — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "delhi aqi: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "delhi aqi explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 100000,
+   "trafficLabel": "100K+",
+   "rank": 6,
+   "score": 95,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-19T04:24:03.494Z",
+   "updatedAt": "2026-12-19T04:24:03.494Z",
+   "lastSeenAt": "2026-12-19T05:24:03.494Z",
+   "publishedAt": "2026-12-19T04:24:03.494Z"
+  },
+  {
+   "id": "demo6",
+   "slug": "upcoming-ipos-this-week",
+   "key": "ipo-upcoming",
+   "keyword": "upcoming ipo",
+   "title": "Upcoming IPOs this week: how to read GMP, dates and lot sizes",
+   "dek": "Retail investors are searching for new issues opening this week and their grey market premium.",
+   "category": "markets",
+   "whyTrending": "IPO weeks with several mainboard issues push \"upcoming IPO\" and \"GMP\" into the top searches.",
+   "whatHappened": "An IPO listing shows the price band, lot size, subscription dates, allotment date and listing date. Grey market premium (GMP) is an unofficial indicator of expected listing gains and is not regulated, so it can swing sharply. In this demo story, three issues opening in the same week have led investors to compare subscription status across retail, HNI and institutional categories, which is published daily by the exchanges.",
+   "keyFacts": [
+    "Check price band, lot size and key dates first",
+    "GMP is unofficial and can change quickly",
+    "Subscription data by category is published daily",
+    "Allotment is by lottery when retail is oversubscribed"
+   ],
+   "whatItMeans": "This is information, not investment advice. Read the offer document, check the company's financials and treat GMP as sentiment rather than a forecast.",
+   "faqs": [
+    {
+     "q": "What is GMP?",
+     "a": "Grey market premium: the unofficial premium at which IPO shares trade before listing."
+    },
+    {
+     "q": "How is allotment decided?",
+     "a": "For oversubscribed retail portions, allotment is generally by lottery."
+    }
+   ],
+   "tags": [
+    "upcoming",
+    "ipo"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "upcoming ipo — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "upcoming ipo: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "upcoming ipo explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 100000,
+   "trafficLabel": "100K+",
+   "rank": 7,
+   "score": 90,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T20:24:03.494Z",
+   "updatedAt": "2026-12-18T20:24:03.494Z",
+   "lastSeenAt": "2026-12-19T01:24:03.494Z",
+   "publishedAt": "2026-12-18T20:24:03.494Z"
+  },
+  {
+   "id": "demo7",
+   "slug": "isro-mission-explained",
+   "key": "isro-mission",
+   "keyword": "isro mission",
+   "title": "ISRO mission explained: what the next launch will do",
+   "dek": "Space fans are searching for launch time, live stream and mission goals.",
+   "category": "science",
+   "whyTrending": "ISRO launches regularly trend in India, especially when they carry a new satellite or test a new capability.",
+   "whatHappened": "A launch notice usually lists the rocket, the payload, the target orbit and the launch window from Sriharikota. Earth-observation satellites help with mapping, agriculture and disaster response; communication satellites support broadcasting and connectivity. In this demo story, interest is focused on the live stream timing and what the payload will study once in orbit.",
+   "keyFacts": [
+    "Launches take place from Sriharikota in Andhra Pradesh",
+    "The launch window can shift with weather or technical checks",
+    "Earth-observation data supports farming and disaster response",
+    "ISRO streams launches live on its official channels"
+   ],
+   "whatItMeans": "Follow ISRO's official channels for the confirmed time; windows can move at short notice.",
+   "faqs": [
+    {
+     "q": "Where can I watch the launch?",
+     "a": "ISRO streams launches live on its official website and social channels."
+    }
+   ],
+   "tags": [
+    "isro",
+    "mission"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "isro mission — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "isro mission: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "isro mission explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 50000,
+   "trafficLabel": "50K+",
+   "rank": 8,
+   "score": 85,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T18:24:03.494Z",
+   "updatedAt": "2026-12-18T18:24:03.494Z",
+   "lastSeenAt": "2026-12-19T00:24:03.494Z",
+   "publishedAt": "2026-12-18T18:24:03.494Z"
+  },
+  {
+   "id": "demo8",
+   "slug": "christmas-holidays",
+   "key": "christmas-holidays",
+   "keyword": "christmas holidays",
+   "title": "Christmas holidays: school breaks, bank holidays and travel rush",
+   "dek": "Families are searching for winter break dates and holiday travel tips.",
+   "category": "lifestyle",
+   "whyTrending": "December brings a cluster of searches around Christmas: school winter breaks, bank holidays, travel bookings and celebrations.",
+   "whatHappened": "School winter breaks vary by state and board, so parents search for local notices. Banks follow a state-wise holiday list, which matters for anyone planning transactions. Railways and airlines see a jump in bookings, and searches for special trains rise. In this demo story, the combined effect of all three has pushed \"Christmas holidays\" into the top trends.",
+   "keyFacts": [
+    "Winter break dates differ by state and school board",
+    "Bank holidays follow a state-wise list",
+    "Special trains and fares are announced for the rush",
+    "Celebration and recipe searches rise in the same week"
+   ],
+   "whatItMeans": "Check your school's and state's official notices for dates, and book travel early.",
+   "faqs": [
+    {
+     "q": "Are banks closed on Christmas?",
+     "a": "Christmas is a bank holiday in most states; check your state's holiday list."
+    }
+   ],
+   "tags": [
+    "christmas",
+    "holidays"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "christmas holidays — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "christmas holidays: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "christmas holidays explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 50000,
+   "trafficLabel": "50K+",
+   "rank": 9,
+   "score": 80,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T16:24:03.494Z",
+   "updatedAt": "2026-12-18T16:24:03.494Z",
+   "lastSeenAt": "2026-12-18T23:24:03.494Z",
+   "publishedAt": "2026-12-18T16:24:03.494Z"
+  },
+  {
+   "id": "demo9",
+   "slug": "premier-league",
+   "key": "league-premier",
+   "keyword": "premier league",
+   "title": "Premier League: why the title race is trending in India",
+   "dek": "Indian football fans are searching for the table, fixtures and weekend results.",
+   "category": "sports",
+   "whyTrending": "The Premier League has a large Indian following, and weekend results regularly trend late at night IST.",
+   "whatHappened": "Interest peaks around big fixtures between top clubs and after upsets that change the table. Indian viewers search for kick-off time in IST, streaming options and highlights. In this demo story, a tight race at the top has kept the table and fixture list among the most searched football topics.",
+   "keyFacts": [
+    "Evening and late-night IST kick-offs drive searches",
+    "Big fixtures and upsets cause the sharpest spikes",
+    "Table and fixtures are the top follow-ups",
+    "Highlights searches peak the next morning"
+   ],
+   "whatItMeans": "Keep an eye on the fixture list for clashes between the top four, which tend to swing the race.",
+   "faqs": [
+    {
+     "q": "What time are Premier League matches in India?",
+     "a": "Most kick off between evening and late night IST."
+    }
+   ],
+   "tags": [
+    "premier",
+    "league"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "premier league — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "premier league: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "premier league explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 50000,
+   "trafficLabel": "50K+",
+   "rank": 10,
+   "score": 75,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T14:24:03.494Z",
+   "updatedAt": "2026-12-18T14:24:03.494Z",
+   "lastSeenAt": "2026-12-18T22:24:03.494Z",
+   "publishedAt": "2026-12-18T14:24:03.494Z"
+  },
+  {
+   "id": "demo10",
+   "slug": "upi-rules",
+   "key": "rules-upi",
+   "keyword": "upi new rules",
+   "title": "UPI rules: what changes for everyday payments",
+   "dek": "Users are searching for how new UPI guidelines affect limits, refunds and apps.",
+   "category": "markets",
+   "whyTrending": "Any change to UPI rules trends quickly because almost every Indian smartphone user relies on it for payments.",
+   "whatHappened": "UPI guidelines are set by NPCI and can cover transaction limits, how quickly failed payments are reversed, how long an inactive ID stays live, and app-level features. In this demo story, users are searching to check whether limits or processes have changed for their bank or app.",
+   "keyFacts": [
+    "UPI rules are issued by NPCI",
+    "Changes can cover limits, refunds and inactive IDs",
+    "Banks and apps roll out changes on their own timelines",
+    "Official circulars are the best source"
+   ],
+   "whatItMeans": "Check your bank's or app's notifications and NPCI's official announcements rather than forwarded messages.",
+   "faqs": [
+    {
+     "q": "Who sets UPI rules?",
+     "a": "The National Payments Corporation of India (NPCI), under RBI oversight."
+    }
+   ],
+   "tags": [
+    "upi",
+    "new",
+    "rules"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "upi new rules — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "upi new rules: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "upi new rules explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 50000,
+   "trafficLabel": "50K+",
+   "rank": 11,
+   "score": 70,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T12:24:03.494Z",
+   "updatedAt": "2026-12-18T12:24:03.494Z",
+   "lastSeenAt": "2026-12-18T21:24:03.494Z",
+   "publishedAt": "2026-12-18T12:24:03.494Z"
+  },
+  {
+   "id": "demo11",
+   "slug": "ssc-result",
+   "key": "result-ssc",
+   "keyword": "ssc result",
+   "title": "SSC result: how to check your scorecard and cut-off",
+   "dek": "Candidates are searching for the result link, merit list and cut-off marks.",
+   "category": "education",
+   "whyTrending": "Recruitment results draw heavy, concentrated search traffic in the hours after they are announced.",
+   "whatHappened": "Results are published on the commission's official website as PDF merit lists and, in many cases, individual scorecards. Cut-off marks are listed by category. Because of the traffic surge, official sites can be slow immediately after release. In this demo story, candidates are also searching for the next stage of the process.",
+   "keyFacts": [
+    "Results are posted only on the official website",
+    "Cut-offs are published category-wise",
+    "Sites can be slow just after release",
+    "The next-stage schedule usually follows"
+   ],
+   "whatItMeans": "Save a copy of your scorecard and watch the official site for document verification or the next tier.",
+   "faqs": [
+    {
+     "q": "Where can I check the result?",
+     "a": "On the official commission website under the results section."
+    }
+   ],
+   "tags": [
+    "ssc",
+    "result"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "ssc result — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "ssc result: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "ssc result explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 50000,
+   "trafficLabel": "50K+",
+   "rank": 12,
+   "score": 65,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T10:24:03.494Z",
+   "updatedAt": "2026-12-18T10:24:03.494Z",
+   "lastSeenAt": "2026-12-18T20:24:03.494Z",
+   "publishedAt": "2026-12-18T10:24:03.494Z"
+  },
+  {
+   "id": "demo12",
+   "slug": "new-year-2027",
+   "key": "2027-year",
+   "keyword": "new year 2027",
+   "title": "New Year 2027: plans, wishes and long weekends",
+   "dek": "Searches for New Year wishes, plans and holiday dates are picking up.",
+   "category": "lifestyle",
+   "whyTrending": "With the year ending, searches for New Year plans, wishes and long-weekend dates rise every day.",
+   "whatHappened": "Readers look for greeting messages to share, events in their city, travel ideas and whether January 1 is a holiday where they live. In this demo story, interest is starting early as people plan short trips around the weekend.",
+   "keyFacts": [
+    "Wishes and greetings top the related searches",
+    "Local events and travel ideas follow",
+    "Holiday status of January 1 varies by state",
+    "Searches peak on December 31"
+   ],
+   "whatItMeans": "Plan early for travel; prices typically rise in the final week of December.",
+   "faqs": [],
+   "tags": [
+    "new",
+    "year",
+    "2027"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "new year 2027 — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "new year 2027: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "new year 2027 explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 20000,
+   "trafficLabel": "20K+",
+   "rank": 13,
+   "score": 60,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T06:24:03.494Z",
+   "updatedAt": "2026-12-18T06:24:03.494Z",
+   "lastSeenAt": "2026-12-18T18:24:03.494Z",
+   "publishedAt": "2026-12-18T06:24:03.494Z"
+  },
+  {
+   "id": "demo13",
+   "slug": "ev-subsidy",
+   "key": "subsidy",
+   "keyword": "ev subsidy",
+   "title": "EV subsidy: what buyers are searching for",
+   "dek": "Prospective electric two-wheeler and car buyers want to know what incentives apply.",
+   "category": "tech",
+   "whyTrending": "Changes or expected changes to electric-vehicle incentives send buyers searching for eligibility and price impact.",
+   "whatHappened": "EV incentives in India can come from central schemes and from state policies, which may include purchase subsidies, road-tax waivers and registration benefits. In this demo story, buyers are comparing on-road prices with and without incentives.",
+   "keyFacts": [
+    "Incentives can be central, state-level, or both",
+    "Road-tax and registration waivers matter too",
+    "On-road price is the real comparison",
+    "Dealers apply some benefits at purchase"
+   ],
+   "whatItMeans": "Ask the dealer for an on-road quote that shows each incentive separately.",
+   "faqs": [],
+   "tags": [
+    "ev",
+    "subsidy"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "ev subsidy — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "ev subsidy: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "ev subsidy explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 20000,
+   "trafficLabel": "20K+",
+   "rank": 14,
+   "score": 55,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T04:24:03.494Z",
+   "updatedAt": "2026-12-18T04:24:03.494Z",
+   "lastSeenAt": "2026-12-18T17:24:03.494Z",
+   "publishedAt": "2026-12-18T04:24:03.494Z"
+  },
+  {
+   "id": "demo14",
+   "slug": "climate-talks",
+   "key": "climate-global-talks",
+   "keyword": "global climate talks",
+   "title": "Climate talks: why India is watching the outcome",
+   "dek": "Searches rise as world leaders gather to discuss climate finance.",
+   "category": "world",
+   "whyTrending": "Global climate negotiations trend in India when finance and emission targets for developing countries are discussed.",
+   "whatHappened": "India's position usually focuses on climate finance from developed countries and fair timelines for emission cuts. In this demo story, interest is driven by questions on how any agreement could affect energy, jobs and costs at home.",
+   "keyFacts": [
+    "Finance for developing countries is a central issue",
+    "India stresses equity in emission timelines",
+    "Outcomes can shape energy policy",
+    "Talks often run past their scheduled end"
+   ],
+   "whatItMeans": "Watch the final text on finance commitments, which is the part most relevant to India.",
+   "faqs": [],
+   "tags": [
+    "global",
+    "climate",
+    "talks"
+   ],
+   "sentiment": "neutral",
+   "confidence": "high",
+   "writer": "demo",
+   "sources": [
+    {
+     "title": "global climate talks — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "global climate talks: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    },
+    {
+     "title": "global climate talks explained (sample)",
+     "url": "https://example.com/",
+     "source": "Example Daily"
+    }
+   ],
+   "traffic": 20000,
+   "trafficLabel": "20K+",
+   "rank": 15,
+   "score": 50,
+   "fromTrends": true,
+   "fromNews": true,
+   "status": "published",
+   "demo": true,
+   "createdAt": "2026-12-18T00:24:03.494Z",
+   "updatedAt": "2026-12-18T00:24:03.494Z",
+   "lastSeenAt": "2026-12-18T15:24:03.494Z",
+   "publishedAt": "2026-12-18T00:24:03.494Z"
+  }
+ ],
+ "trends": [
+  {
+   "keyword": "india vs australia",
+   "trafficLabel": "1M+",
+   "traffic": 1000000,
+   "rank": 1,
+   "pubDate": "2026-12-19T04:54:03.494Z",
+   "category": "sports",
+   "news": [
+    {
+     "title": "india vs australia — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "india vs australia: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "australia-india",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "gold rate today",
+   "trafficLabel": "500K+",
+   "traffic": 500000,
+   "rank": 2,
+   "pubDate": "2026-12-19T03:24:03.494Z",
+   "category": "markets",
+   "news": [
+    {
+     "title": "gold rate today — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "gold rate today: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "gold-rate",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "ai smartphone launch",
+   "trafficLabel": "200K+",
+   "traffic": 200000,
+   "rank": 3,
+   "pubDate": "2026-12-19T02:24:03.494Z",
+   "category": "tech",
+   "news": [
+    {
+     "title": "ai smartphone launch — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "ai smartphone launch: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "launch-smartphone",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "board exam date sheet",
+   "trafficLabel": "200K+",
+   "traffic": 200000,
+   "rank": 4,
+   "pubDate": "2026-12-19T00:24:03.494Z",
+   "category": "education",
+   "news": [
+    {
+     "title": "board exam date sheet — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "board exam date sheet: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "board-date-exam-sheet",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "ott releases this week",
+   "trafficLabel": "100K+",
+   "traffic": 100000,
+   "rank": 5,
+   "pubDate": "2026-12-18T22:24:03.494Z",
+   "category": "entertainment",
+   "news": [
+    {
+     "title": "ott releases this week — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "ott releases this week: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "ott-releases-week",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "delhi aqi",
+   "trafficLabel": "100K+",
+   "traffic": 100000,
+   "rank": 6,
+   "pubDate": "2026-12-19T04:24:03.494Z",
+   "category": "india",
+   "news": [
+    {
+     "title": "delhi aqi — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "delhi aqi: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "aqi-delhi",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "upcoming ipo",
+   "trafficLabel": "100K+",
+   "traffic": 100000,
+   "rank": 7,
+   "pubDate": "2026-12-18T20:24:03.494Z",
+   "category": "markets",
+   "news": [
+    {
+     "title": "upcoming ipo — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "upcoming ipo: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "ipo-upcoming",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "isro mission",
+   "trafficLabel": "50K+",
+   "traffic": 50000,
+   "rank": 8,
+   "pubDate": "2026-12-18T18:24:03.494Z",
+   "category": "science",
+   "news": [
+    {
+     "title": "isro mission — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "isro mission: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "isro-mission",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "christmas holidays",
+   "trafficLabel": "50K+",
+   "traffic": 50000,
+   "rank": 9,
+   "pubDate": "2026-12-18T16:24:03.494Z",
+   "category": "lifestyle",
+   "news": [
+    {
+     "title": "christmas holidays — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "christmas holidays: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "christmas-holidays",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "premier league",
+   "trafficLabel": "50K+",
+   "traffic": 50000,
+   "rank": 10,
+   "pubDate": "2026-12-18T14:24:03.494Z",
+   "category": "sports",
+   "news": [
+    {
+     "title": "premier league — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "premier league: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "league-premier",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "upi new rules",
+   "trafficLabel": "50K+",
+   "traffic": 50000,
+   "rank": 11,
+   "pubDate": "2026-12-18T12:24:03.494Z",
+   "category": "markets",
+   "news": [
+    {
+     "title": "upi new rules — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "upi new rules: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "rules-upi",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "ssc result",
+   "trafficLabel": "50K+",
+   "traffic": 50000,
+   "rank": 12,
+   "pubDate": "2026-12-18T10:24:03.494Z",
+   "category": "education",
+   "news": [
+    {
+     "title": "ssc result — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "ssc result: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "result-ssc",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "new year 2027",
+   "trafficLabel": "20K+",
+   "traffic": 20000,
+   "rank": 13,
+   "pubDate": "2026-12-18T06:24:03.494Z",
+   "category": "lifestyle",
+   "news": [
+    {
+     "title": "new year 2027 — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "new year 2027: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "2027-year",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "ev subsidy",
+   "trafficLabel": "20K+",
+   "traffic": 20000,
+   "rank": 14,
+   "pubDate": "2026-12-18T04:24:03.494Z",
+   "category": "tech",
+   "news": [
+    {
+     "title": "ev subsidy — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "ev subsidy: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "subsidy",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  },
+  {
+   "keyword": "global climate talks",
+   "trafficLabel": "20K+",
+   "traffic": 20000,
+   "rank": 15,
+   "pubDate": "2026-12-18T00:24:03.494Z",
+   "category": "world",
+   "news": [
+    {
+     "title": "global climate talks — latest coverage (sample)",
+     "url": "https://example.com/",
+     "source": "Sample News"
+    },
+    {
+     "title": "global climate talks: what we know (sample)",
+     "url": "https://example.com/",
+     "source": "Demo Times"
+    }
+   ],
+   "key": "climate-global-talks",
+   "fetchedAt": "2026-12-19T06:24:03.494Z"
+  }
+ ],
+ "trendHistory": {
+  "australia-india": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 216050,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 206624,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 258828,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 295135,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 405727,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 474227,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 470485,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 586158,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 644570,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 725357,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 847210,
+    "rank": 1
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 970768,
+    "rank": 1
+   }
+  ],
+  "gold-rate": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 104061,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 102026,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 116107,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 122443,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 146055,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 183143,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 208846,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 269118,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 308366,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 400308,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 466688,
+    "rank": 2
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 466191,
+    "rank": 2
+   }
+  ],
+  "launch-smartphone": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 38118,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 44193,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 45788,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 43451,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 50913,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 58708,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 74394,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 92253,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 115581,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 125565,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 172793,
+    "rank": 3
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 217688,
+    "rank": 3
+   }
+  ],
+  "board-date-exam-sheet": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 40182,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 42736,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 49918,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 60496,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 79068,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 82232,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 103766,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 125038,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 126474,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 143016,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 180332,
+    "rank": 4
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 210919,
+    "rank": 4
+   }
+  ],
+  "ott-releases-week": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 19991,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 19022,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 21993,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 25360,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 33378,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 35657,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 41743,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 50556,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 59947,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 68092,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 79658,
+    "rank": 5
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 92930,
+    "rank": 5
+   }
+  ],
+  "aqi-delhi": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 19160,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 19411,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 21888,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 21507,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 27998,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 30399,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 36827,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 43514,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 60306,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 73565,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 77552,
+    "rank": 6
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 98546,
+    "rank": 6
+   }
+  ],
+  "ipo-upcoming": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 18569,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 22923,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 25641,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 29794,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 40779,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 40951,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 49212,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 55345,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 68016,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 76193,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 81036,
+    "rank": 7
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 109665,
+    "rank": 7
+   }
+  ],
+  "isro-mission": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 10836,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 10895,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 11362,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 12629,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 16277,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 18391,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 22743,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 26797,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 29381,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 37823,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 44876,
+    "rank": 8
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 46391,
+    "rank": 8
+   }
+  ],
+  "christmas-holidays": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 9915,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 10215,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 10060,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 12572,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 14123,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 15690,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 17999,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 24704,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 25786,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 32336,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 37607,
+    "rank": 9
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 49206,
+    "rank": 9
+   }
+  ],
+  "league-premier": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 10201,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 10267,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 13123,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 16303,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 20109,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 20338,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 26256,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 30666,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 37171,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 39634,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 46450,
+    "rank": 10
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 54755,
+    "rank": 10
+   }
+  ],
+  "rules-upi": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 10975,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 11347,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 12257,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 12051,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 14600,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 19259,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 21850,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 27730,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 31397,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 35108,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 39958,
+    "rank": 11
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 48836,
+    "rank": 11
+   }
+  ],
+  "result-ssc": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 9388,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 9636,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 9771,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 12650,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 12448,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 14851,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 19830,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 23838,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 30712,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 31977,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 45280,
+    "rank": 12
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 48849,
+    "rank": 12
+   }
+  ],
+  "2027-year": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 4055,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 4799,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 5476,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 5672,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 6962,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 9646,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 11217,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 12177,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 14372,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 16513,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 17434,
+    "rank": 13
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 18299,
+    "rank": 13
+   }
+  ],
+  "subsidy": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 4039,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 4302,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 4603,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 5075,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 6300,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 7068,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 8468,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 9920,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 13675,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 15562,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 16175,
+    "rank": 14
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 18076,
+    "rank": 14
+   }
+  ],
+  "climate-global-talks": [
+   {
+    "t": "2026-12-18T18:24:03.494Z",
+    "traffic": 4310,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-18T19:24:03.494Z",
+    "traffic": 3762,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-18T20:24:03.494Z",
+    "traffic": 4612,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-18T21:24:03.494Z",
+    "traffic": 4883,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-18T22:24:03.494Z",
+    "traffic": 5427,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-18T23:24:03.494Z",
+    "traffic": 6320,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-19T00:24:03.494Z",
+    "traffic": 6805,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-19T01:24:03.494Z",
+    "traffic": 9415,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-19T02:24:03.494Z",
+    "traffic": 10297,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-19T03:24:03.494Z",
+    "traffic": 14440,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-19T04:24:03.494Z",
+    "traffic": 15025,
+    "rank": 15
+   },
+   {
+    "t": "2026-12-19T05:24:03.494Z",
+    "traffic": 18217,
+    "rank": 15
+   }
+  ]
+ },
+ "wire": {
+  "sports": [
+   {
+    "title": "india vs australia: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-19T04:54:03.494Z"
+   },
+   {
+    "title": "premier league: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T14:24:03.494Z"
+   }
+  ],
+  "markets": [
+   {
+    "title": "gold rate today: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-19T03:24:03.494Z"
+   },
+   {
+    "title": "upcoming ipo: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T20:24:03.494Z"
+   },
+   {
+    "title": "upi new rules: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T12:24:03.494Z"
+   }
+  ],
+  "tech": [
+   {
+    "title": "ai smartphone launch: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-19T02:24:03.494Z"
+   },
+   {
+    "title": "ev subsidy: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T04:24:03.494Z"
+   }
+  ],
+  "education": [
+   {
+    "title": "board exam date sheet: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-19T00:24:03.494Z"
+   },
+   {
+    "title": "ssc result: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T10:24:03.494Z"
+   }
+  ],
+  "entertainment": [
+   {
+    "title": "ott releases this week: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T22:24:03.494Z"
+   }
+  ],
+  "india": [
+   {
+    "title": "delhi aqi: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-19T04:24:03.494Z"
+   }
+  ],
+  "science": [
+   {
+    "title": "isro mission: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T18:24:03.494Z"
+   }
+  ],
+  "lifestyle": [
+   {
+    "title": "christmas holidays: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T16:24:03.494Z"
+   },
+   {
+    "title": "new year 2027: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T06:24:03.494Z"
+   }
+  ],
+  "world": [
+   {
+    "title": "global climate talks: sample headline from the news wire",
+    "url": "https://example.com/",
+    "source": "Sample Wire",
+    "pubDate": "2026-12-18T00:24:03.494Z"
+   }
+  ]
+ },
+ "wireUpdatedAt": "2026-12-19T06:24:03.494Z",
+ "views": {
+  "india-vs-australia-trending-today-match-day-guide": 900,
+  "gold-rate-today": 450,
+  "why-ai-smartphones-are-trending": 300,
+  "board-exam-date-sheet": 225,
+  "ott-releases-this-week": 180,
+  "delhi-aqi-today": 150,
+  "upcoming-ipos-this-week": 129,
+  "isro-mission-explained": 113,
+  "christmas-holidays": 100,
+  "premier-league": 90,
+  "upi-rules": 82,
+  "ssc-result": 75,
+  "new-year-2027": 69,
+  "ev-subsidy": 64,
+  "climate-talks": 60
+ },
+ "dailyViews": {
+  "2026-12-19": 0,
+  "2026-12-18": 0,
+  "2026-12-17": 0,
+  "2026-12-16": 0,
+  "2026-12-15": 0,
+  "2026-12-14": 0,
+  "2026-12-13": 0,
+  "2026-12-12": 0,
+  "2026-12-11": 0,
+  "2026-12-10": 0,
+  "2026-12-09": 0,
+  "2026-12-08": 0,
+  "2026-12-07": 0,
+  "2026-12-06": 0
+ }
+}
