@@ -1,0 +1,14 @@
+{
+  "name": "trendpulse",
+  "version": "1.0.0",
+  "description": "Automated Google Trends + Google News explainer site with AI writing, AdSense slots and free games",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node -e \"process.env.MOCK_FEEDS='true';require('./server.js')\"",
+    "reset": "node -e \"require('fs').rmSync('data/db.json',{force:true});console.log('db.json removed: demo content will load on next start')\"",
+    "seed": "node scripts/make_seed.js"
+  }
+}
